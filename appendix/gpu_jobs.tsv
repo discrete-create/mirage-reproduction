@@ -1,0 +1,9 @@
+# name	relative source	entrypoint	relocated variable	output subdirectory	input staging	gpu worker flags	analysis flags
+nonblack	MIRAGE_ACL_v29_full2000/scripts	s1_nonblack_2000.py	OUT_DIR	nonblack	imgs		--analyze --tc-gpus {gpus}
+dla	MIRAGE_ACL_v29_full2000/scripts	s3a_dla_2000.py	OUT_DIR	dla			--analyze
+covariance	MIRAGE_ACL_v29_full2000/scripts	s3b_sweeps_2000.py	OUT_DIR	covariance			--analyze --tc-gpus {gpus}
+same_image	MIRAGE_ACL_supp_v26_W2W3/scripts	run_w2_eval.py	OUT_ROOT	w2	W2_deconfound/w2_manifest.json		
+style	MIRAGE_ACL_v29_full2000/scripts	s8_style_2000.py	OUT_DIR	style			--analyze
+vizwiz_probe	MIRAGE_ACL_supp_v25/scripts	run_e7_probe_generalization.py	OUT_DIR	vizwiz_probe		--mode capture	--mode analyze --gpu {gpu}
+vizwiz_gate	MIRAGE_ACL_supp_v25/scripts	run_e5_vizwiz_pareto_graded.py	OUT_DIR	vizwiz_gate	graded_sample.json	--mode worker	--mode analyze --tc-gpus {gpus}
+latency	MIRAGE_ACL_supp_v26_W2W3/scripts	run_w3_latency_matched.py	OUT_DIR	latency		--n-items 200	

@@ -1,0 +1,10 @@
+# name	source folder	entrypoint	output variable	output folder	input link	worker flags	analysis flags
+hx_necessity	MIRAGE_ACL_v29_full2000/scripts	s6_hx_necessity_full.py	OUT_DIR	hx_necessity	banks		--analyze --tc-gpus {gpus}
+hx_upstream	MIRAGE_ACL_v29_full2000/scripts	s7_path_blocking_2000.py	OUT_DIR	hx_upstream		--part p1_upstream	--part p1_upstream --analyze --judge-gpus {gpus}
+hx_natural	MIRAGE_ACL_v29_full2000/scripts	s7_path_blocking_2000.py	OUT_DIR	hx_natural		--part p2_swap	--part p2_swap --analyze --judge-gpus {gpus}
+hx_blur	MIRAGE_ACL_v29_full2000/scripts	s7_path_blocking_2000.py	OUT_DIR	hx_blur		--part p3_blur	--part p3_blur --analyze --judge-gpus {gpus}
+vision_probe	MIRAGE_ACL_supp_v26_W2W3/scripts	run_w3_vision_probe.py	OUT_DIR	vision_probe			
+ask_first	MIRAGE_ACL_supp_v26_W2W3/scripts	run_w3_vischeck.py	OUT_DIR	ask_first		--part all	
+test_prefill	MIRAGE_ACL_supp_v25_P0/scripts	run_p0_prefill_worker.py	P0_ROOT	test_prefill			
+cal_prefill	MIRAGE_ACL_supp_v25_P0/scripts	run_p0_5_cal_prefill.py	OUT_DIR	cal_prefill			
+localization_control	MIRAGE_ACL_supp_v25/scripts	run_e2_generate_shard.py	OUT_DIR	localization_control		--shard-idx 0 --num-shards 1	

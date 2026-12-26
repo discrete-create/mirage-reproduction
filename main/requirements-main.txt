@@ -1,0 +1,14 @@
+# Install the CUDA-appropriate PyTorch and torchvision build first.
+transformers==5.8.1
+huggingface-hub==1.27.0
+accelerate==1.12.0
+safetensors==0.7.0
+tokenizers==0.22.2
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.1
+pandas==2.2.2
+pyarrow==23.0.0
+matplotlib
+threadpoolctl==3.5.0
+requests

@@ -1,0 +1,2 @@
+# name	source folder	entrypoint	output variable	output folder	input link	worker flags	analysis flags
+frozen_latency	MIRAGE_ACL_submission_full2000_20261217	latency.py	OUT	frozen_latency	gate_thresholds.csv	--budget 10 --n-items 200	

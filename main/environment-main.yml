@@ -1,0 +1,8 @@
+name: mirage-main
+channels:
+  - defaults
+dependencies:
+  - python=3.12.7
+  - pillow=10.4.0=py312h5eee18b_0
+  - jpeg=9e=h5eee18b_3
+  - pip

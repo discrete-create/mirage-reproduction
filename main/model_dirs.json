@@ -1,0 +1,6 @@
+{
+  "qwen3vl": "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204",
+  "gemma3_4b": "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204",
+  "qwen35_9b": "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204",
+  "gemma4_12b": "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204"
+}
