@@ -13,8 +13,7 @@ OLD = BASE / "MIRAGE_ACL_v27_causal"
 SUPP = BASE / "MIRAGE_ACL_supp_v26_W2W3"
 ARCHIVE = OLD / "results/exp4_6_gaps"
 TC = BASE / "torchcast_decision_deploy"
-GEMMA4_SITE = (BASE / "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204"
-               / ".venv-vllm/lib/python3.12/site-packages")
+GEMMA4_SITE = Path(os.environ.get("MIRAGE_GEMMA4_SITE", BASE / "gemma4-site"))
 MODELS = {
     "qwen3vl": ("1", 21, 24, 500),
     "gemma3_4b": ("2", 17, 36, 500),

@@ -31,7 +31,7 @@ def isolate(gpu=""):
     runtime_dir.mkdir(exist_ok=True)
     cache = Path(tempfile.mkdtemp(prefix=f"{gpu or 'cpu'}-", dir=runtime_dir))
     tempfile.tempdir = str(cache)
-    for key in ("TMPDIR", "TMP", "TEMP"):
+    for key in ("HOME", "TMPDIR", "TMP", "TEMP"):
         os.environ[key] = str(cache)
     for key in ("TRITON_CACHE_DIR", "TRITON_HOME", "CUDA_CACHE_PATH", "TORCH_HOME",
                 "TORCHINDUCTOR_CACHE_DIR", "TORCH_EXTENSIONS_DIR", "HF_HOME", "HF_HUB_CACHE",

@@ -1,5 +1,8 @@
 # MIRAGE · ARR v13
 
+**Revised results:** see [the current protocol](../CURRENT_PROTOCOL.md) for the four-model 8,000-question circuit scores and the full 2,000-question extension fits and swaps. The historical replay descriptions below refer to their original artifacts.
+
+
 This release focuses on the main experiments in Tables 1–3 and Figure 2. Use the separate dataset ZIP for GQA questions, image reconstruction and prompts. Extract the archives into sibling directories named `code` and `dataset`. Run the commands below from `code`.
 
 ## Recompute the results on CPU

@@ -1,5 +1,8 @@
 # MIRAGE v13 ARR appendix reproduction
 
+**Revised results:** see [the current protocol](../CURRENT_PROTOCOL.md) for the four-model 8,000-question circuit scores and the full 2,000-question extension fits and swaps. The historical replay descriptions below refer to their original artifacts.
+
+
 The reference is MIRAGE v13 ARR, Appendix Tables 4–28. The CPU replays use study records with fixed question IDs, cohorts, scoring and checkpoints. They do not require an NVIDIA GPU. The GPU queue runs the original inference and intervention workers on held-out data, reuses the frozen ranking or calibration inputs specified by the paper, and writes to a separate output directory.
 
 ## CPU replay

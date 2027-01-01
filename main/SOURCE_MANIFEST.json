@@ -1,0 +1,632 @@
+{
+  "MIRAGE_ACL_main_push_supplements/scripts/common.py": {
+    "packaged_sha256": "7e9ebef9d5bb273c01d39cd1b9336f5e512f69966791fefdb5d9bb63446276bf"
+  },
+  "MIRAGE_ACL_main_push_supplements/scripts/task1_vizwiz.py": {
+    "packaged_sha256": "84003a19b15b1b2ed252526deb3f9c965d2930b12e1bd76f2d8ae7efe6f14d5e"
+  },
+  "MIRAGE_ACL_rebuttal_W123/tc_judge_helper.py": {
+    "packaged_sha256": "320448467fd5b6c4375a9620b308f0839403aa2ed6cd95b3700b12902ac826ce"
+  },
+  "MIRAGE_ACL_supp_v25/scripts/run_e1_analyze.py": {
+    "packaged_sha256": "91e7ea98ee305b3687516300acbd11094e123a1dc661c1e820e1d9cf7f7630e2"
+  },
+  "MIRAGE_ACL_supp_v25/scripts/run_e1_capture_shard.py": {
+    "packaged_sha256": "73de6b3560f1fdd7925229ee6056d0ffeaa76a614cd408297854e7bcd65609e4"
+  },
+  "MIRAGE_ACL_supp_v25/scripts/v25_rules.py": {
+    "packaged_sha256": "e5d7431c0265e28a7a9ba9a063e3556630c557ddf18af602fcdd70467028bff3"
+  },
+  "MIRAGE_ACL_supp_v25_P0/scripts/run_p0_5_analyze.py": {
+    "packaged_sha256": "1331983cad11d405e87911ce1212ca6789f471a908d6c6168f2eda9075d01f42"
+  },
+  "MIRAGE_ACL_supp_v25_P0/scripts/run_p0_5b_analyze.py": {
+    "packaged_sha256": "bd9e8957857ca92c8c33cbd051d7ef96bc7f40bcfc77ce88ab42ca49c09e605c"
+  },
+  "MIRAGE_ACL_supp_v26_W2W3/Final_Polish/scripts/run_nonblack_occlusion.py": {
+    "packaged_sha256": "86a16f81edef9c76f021774085987214ff8d9d3b271b0a1be3e0661a16bf7674"
+  },
+  "MIRAGE_ACL_supp_v26_W2W3/scripts/run_h5_scene_counterfactual.py": {
+    "packaged_sha256": "4262ccbc94c5b6929e641d5fc138506cf18feeb28878ca71176f7a0c50eb038e"
+  },
+  "MIRAGE_ACL_supp_v26_W2W3/scripts/run_qwen35_n1000.py": {
+    "packaged_sha256": "2513446b2863ef222fc90c0c654bf8b24ff171d02c63970f97f6c337b960c099"
+  },
+  "MIRAGE_ACL_supp_v26_W2W3/scripts/run_why_interventions_z.py": {
+    "packaged_sha256": "4a3f0cc2199e37280baf61e81fc05122c1dc89b71fabf7b57b2292cc7d848bdf"
+  },
+  "MIRAGE_ACL_v26_ARR_revisions/scripts/exp2_gemma_qwen_disconnect_diag.py": {
+    "packaged_sha256": "3735defd4a6c77237ba670f0495783ec5867cc6ffe7b64d22a6025d1efa486a3"
+  },
+  "MIRAGE_ACL_v26_ARR_revisions/scripts/exp3_lambda_continuum.py": {
+    "packaged_sha256": "b3b8a05eee1f4fd02980ea5c26faa56dc4bd3c59b5fcb0a8a30fdc1edcaffcf6"
+  },
+  "MIRAGE_ACL_v26_ARR_revisions/scripts/exp6b_gemma4_h4.py": {
+    "packaged_sha256": "80262ed4745a5c366fa08c2cc28a488698549d4a9109a30a6fca73fcaeb2cd06"
+  },
+  "MIRAGE_ACL_v27_causal/scripts/run_exp1_necessity.py": {
+    "packaged_sha256": "56a45205fa6049799e3a2cd5a23b966c3682e83f88a35739c256af60f6acfc3a"
+  },
+  "MIRAGE_ACL_v27_causal/scripts/run_exp2_mediation.py": {
+    "packaged_sha256": "7a5ee5b62bbe375e77224fff615d08c2f746c0dc5290f1a2462d641e4fb6a60f"
+  },
+  "MIRAGE_ACL_v27_causal/scripts/run_exp3_h5_path.py": {
+    "packaged_sha256": "6b18803a8abfa085e20bac59a7f1c3390e321794202c0b8f802415564cb54307"
+  },
+  "MIRAGE_ACL_v27_causal/scripts/run_exp4_6_gaps.py": {
+    "packaged_sha256": "7b042911d0910117ea709b47f59aa3d2ffb7ca0102635834055adb5ebb6a70af"
+  },
+  "MIRAGE_ACL_v28_revisions/expA_dla_whitening/audit_cached.py": {
+    "packaged_sha256": "d88379063f8928cbcbac876a6c5506b855c2cc4e69e52807ef3049b7d337ca22"
+  },
+  "MIRAGE_ACL_v28_revisions/expA_dla_whitening/run_sweeps.py": {
+    "packaged_sha256": "1a6d693eafc85f3630b52466d1127865af1cf95cd2d38eeeced59f672957867c"
+  },
+  "MIRAGE_ACL_v28_revisions/expB_swap_decomp/run_swaps.py": {
+    "packaged_sha256": "facb7b8d57b15405c009b724692ef3754813d0de5afbe252300f8db39653f7df"
+  },
+  "MIRAGE_ACL_v28_revisions/expB_swap_decomp/summarize.py": {
+    "packaged_sha256": "e3d0a6cf5f83a19f6e518c7b3eff4723f676b3a4d34802dd2e14974c400fd81b"
+  },
+  "MIRAGE_ACL_v28_revisions/expD_hx_necessity/analyze_d.py": {
+    "packaged_sha256": "768f4e3113da294f1e3532972dfb783be7cbba18b70e87314d59e665581c7c3c"
+  },
+  "MIRAGE_ACL_v28_revisions/expD_hx_necessity/run_d.py": {
+    "packaged_sha256": "fd68eaf50e3a75aa01f6d42aed0e34028cb180c234bac484705f79081bbe13d8"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s1_nonblack_2000.py": {
+    "packaged_sha256": "0514804f6b696a0308bc2379f2a81848720e9c92a3c5b4bc3679bfdbf77dcc30"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s2a_steering_2000.py": {
+    "packaged_sha256": "9d57134aa38572b62041a5a728d683ff1f396e7e9272c71bfcac08b691ac059e"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s2b_interventions_z_2000.py": {
+    "packaged_sha256": "b4b18d7d99a31d83c3b8bc5ea80fd4f14397e530046765a7ef9db8d506981390"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s3a_dla_2000.py": {
+    "packaged_sha256": "95ca5a7a0a6085b78c54ebc40d0bec40407a2baa3612e53b22c73e7e5823740d"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s3b_sweeps_2000.py": {
+    "packaged_sha256": "3f1ef5bde89d38b7143ceb21f2fdd3c1fa52be1e5ca92b2853a9d5a7291b8760"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s4_swaps_2000.py": {
+    "packaged_sha256": "1b309471fd802b0ede70aa55286c0bfc4077f92bbbd3185f8773d9c3927b823e"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s5_bg_semantic_2000.py": {
+    "packaged_sha256": "c998409d824176ce4374ca7c1c9414c977ceb9deb9f3d70ae5f66044ce50b5d0"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s6_hx_necessity_full.py": {
+    "packaged_sha256": "466d7194e09b7005028380d63b306a8c0bb30715c046f5846354bbbb9c489b9c"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s7_path_blocking_2000.py": {
+    "packaged_sha256": "6efa198bbc5e7eed69810031ec22ed0c78d68cfcf562407dd81712c138582a20"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/s8_style_2000.py": {
+    "packaged_sha256": "be97e43aab11b62928b1671d361bb3704de2cd66a2809ecf63f8df3f358b3e8c"
+  },
+  "MIRAGE_ACL_v29_full2000/scripts/wave1_runtime.py": {
+    "packaged_sha256": "87a19b4b16bd7afcb3f81a3ec3f1b58ad2146cbf55ebfdb28b138df55a83c7ee"
+  },
+  "MIRAGE_C3_20261218/analysis.py": {
+    "packaged_sha256": "70e2bcef1f8a163fa6b6762ee1c2dfdfa61d832c35fc6a5cfef12e754dd5a7e6"
+  },
+  "MIRAGE_C3_20261218/assets.py": {
+    "packaged_sha256": "ecc31f19f078f39fa49884dfc2dee818de96fb22cae42fce2efad1904515512a"
+  },
+  "MIRAGE_C3_20261218/capture.py": {
+    "packaged_sha256": "ecbbc309ed4d955d0b79d9847310ac8f5f0e81e961f030d43e11d60c76a30550"
+  },
+  "MIRAGE_C3_20261218/continue_extended.py": {
+    "packaged_sha256": "ef06614366fa2c859173cb8e0bc28aebb17bd765a22312cebb21578de0781bf7"
+  },
+  "MIRAGE_C3_20261218/engine.py": {
+    "packaged_sha256": "515633c4ac3d51b406a761f7920de1514a606879198ce99142c5f543bae2f1f8"
+  },
+  "MIRAGE_C3_20261218/eval.py": {
+    "packaged_sha256": "740a84f6ce0a2dface3e5f2c21dbdc64e68ff5be5f44c48ab0c6acb1020fe195"
+  },
+  "MIRAGE_C3_20261218/extended.py": {
+    "packaged_sha256": "098949bc1dfc0a3404d2c6948fb118af14bfe8e28065bf4f98d3491a83af44b8"
+  },
+  "MIRAGE_C3_20261218/fit.py": {
+    "packaged_sha256": "2e12114b4a6f6c7beaa7ab48e8ed8d22ff00b0a6b4cd1acbc01c5bec957b0599"
+  },
+  "MIRAGE_C3_20261218/intervene.py": {
+    "packaged_sha256": "9ec676803b49c29a2e9f9b2d50718df604cd272e3094959202788a816e541e4e"
+  },
+  "MIRAGE_C3_20261218/latency.py": {
+    "packaged_sha256": "b5b9724137a7206d3bda0fdd444ed905448afc47e636fbdc7ca56acf4b757c21"
+  },
+  "MIRAGE_C3_20261218/prefit_readouts.py": {
+    "packaged_sha256": "26baaa332beae0c6890ddaf3a8ec71f4e625b5fd0be8dff89762f03b82891991"
+  },
+  "MIRAGE_C3_20261218/report.py": {
+    "packaged_sha256": "442e7bec31db64f390f465060ed7e965066c493ac5e169b92c2f040fa4cf5711"
+  },
+  "MIRAGE_C3_20261218/run_pipeline.py": {
+    "packaged_sha256": "997af480eb2ded21895931b391e278940171290134e2c90d54bef61053544af1"
+  },
+  "MIRAGE_C3_20261218/semantic_eval.py": {
+    "packaged_sha256": "2aa92548e9cc2ea7a1c57c73d812dadc696270c4151f175ac3657d6ca16e02d6"
+  },
+  "MIRAGE_C3_20261218/sequential_fit.py": {
+    "packaged_sha256": "d2f20271250759a16a65d117ff9479cf6d06a152c23e5cb15e8d5818367cec50"
+  },
+  "MIRAGE_C3_20261218/strength_scan.py": {
+    "packaged_sha256": "94c270327472134665ec9853c1ae2ddb51f1d39ae4ac4a8ce62dbd43685b0087"
+  },
+  "MIRAGE_C3_20261218/torchcast_local.py": {
+    "packaged_sha256": "00d3c251b7a090d87f5472750398d7a97ef9222ae322eded9ccd6034b0037554"
+  },
+  "MIRAGE_C3_20261218/vizwiz.py": {
+    "packaged_sha256": "45fd78966ef42ba2bd164271718f983cfdf44abc2590ed8ca69334bab2894897"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201/e_jobs.py": {
+    "packaged_sha256": "c926af75d763f17347e2a66d8a8b36c294bf2e8f9faa2140e567d15f97151d64"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201/e_mattr.py": {
+    "packaged_sha256": "0468e95280909c193631dab4f388fe38fab27583ed6bf105b656a8a125e10922"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201/onevision_protocol.py": {
+    "packaged_sha256": "57d894d205a536c8f526b6ad2125166a36641102897a67610da780c2cd91e884"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/adapter.py": {
+    "packaged_sha256": "6064679cb33ad3ff02ca64d025026bd0f5647ff278c4f7ebcaf1c7a5eed8322e"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_controls.py": {
+    "packaged_sha256": "b0723c743d99b9b19b42b8835b2cdae577f794b5e276379fbf7d5e7501073a93"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_jobs.py": {
+    "packaged_sha256": "10828e6df9222a1312e2b3c15761fbaaf46359a223e2ced5ce4ac0b0c56a4c60"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_jobs_impl.py": {
+    "packaged_sha256": "c96bfe40d4b8e973320c9ac47fd944bbf10407ccc08564fddbf7704c33853bbd"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_mattr.py": {
+    "packaged_sha256": "7574bcc330e5de80d81f5e9e18f15375eaf330479f1f6d268e1673d0e262ac1a"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_pipeline.py": {
+    "packaged_sha256": "fe93d782f36e389eeb5ae4ca0bc10d2581b035a9530cd0a4191c923113ea039b"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_pipeline_impl.py": {
+    "packaged_sha256": "6b93f0568986b1d6be3261f041706007b936e0f6343e5c97e1dc45066a508d03"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_score.py": {
+    "packaged_sha256": "cc942f514e89b9dae0005dcbd08fd4a4e9351339c6a84e0a398458b2cac9b6c6"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/e_train.py": {
+    "packaged_sha256": "26b548b660ca1320549eff68ed4c30a1ad38291515b63909cae1074c9dedbf68"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/full_cohort.py": {
+    "packaged_sha256": "55e60afc1bb32c4df39ccb9901cb8cdc9467f6a1c9f9efccfcad595305e90f42"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/full_workers.py": {
+    "packaged_sha256": "167161cbe285ef767fd743bf91a531bfb1dc133689232af4704f4c340eecfa6c"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/g_common.py": {
+    "packaged_sha256": "b570f27a54b29d2fd1988373ad58011eb497eacf5a332f2fe19ca9690e2e5463"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/gpu_admission.py": {
+    "packaged_sha256": "7c129c92aae3d92f922c59e4be920c7c85ebfef64dada121e4665fb86443e9bf"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/gpu_shared.py": {
+    "packaged_sha256": "8e8ff9ac1b7ac04165a0dcbda90701c9b4903cc0ded1154976aa94cd31f229b1"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/gpu_supervisor.py": {
+    "packaged_sha256": "9c353f2a2ccb822752a8a708bf33e1597c3325db3e4712ed653a7baecac861a1"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/model_gemma3_4b.py": {
+    "packaged_sha256": "a9e5ac334cca9725704d679e0246ba09dc945b88b417d15a3f81ffff5c97cde9"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/model_stage.py": {
+    "packaged_sha256": "839921a7c7a3b4853226dbafd55a58be6569eefd8ec7f6a2ba0a6b24bbfbd6e0"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/native_rules.py": {
+    "packaged_sha256": "80ec63b0f7ea3c062ea5129aeec6376196edddd124bf0acfa439dbae950f9e9b"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/onevision_protocol.py": {
+    "packaged_sha256": "29dbc8ca72cdfa7066ada719f5c0cf3551ff4a001cd94f21f08a4493f13e5b54"
+  },
+  "MIRAGE_exp/formal/mattr_gemma3_4b_gqa_pairs_neutral_20261201_mainline_20261204/rank4.py": {
+    "packaged_sha256": "e08730be87bb7abcdfad2879e3364b9e907e1db7c04b8718756fe55463d22366"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/adapter.py": {
+    "packaged_sha256": "1de8bcd92927fe18b7d6cd1b1481bcfe717cb1d474438427d4882b6eb41e8571"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_controls.py": {
+    "packaged_sha256": "b0723c743d99b9b19b42b8835b2cdae577f794b5e276379fbf7d5e7501073a93"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_jobs.py": {
+    "packaged_sha256": "10828e6df9222a1312e2b3c15761fbaaf46359a223e2ced5ce4ac0b0c56a4c60"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_jobs_impl.py": {
+    "packaged_sha256": "c96bfe40d4b8e973320c9ac47fd944bbf10407ccc08564fddbf7704c33853bbd"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_mattr.py": {
+    "packaged_sha256": "7574bcc330e5de80d81f5e9e18f15375eaf330479f1f6d268e1673d0e262ac1a"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_pipeline.py": {
+    "packaged_sha256": "fe93d782f36e389eeb5ae4ca0bc10d2581b035a9530cd0a4191c923113ea039b"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_pipeline_impl.py": {
+    "packaged_sha256": "6b93f0568986b1d6be3261f041706007b936e0f6343e5c97e1dc45066a508d03"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_score.py": {
+    "packaged_sha256": "cc942f514e89b9dae0005dcbd08fd4a4e9351339c6a84e0a398458b2cac9b6c6"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/e_train.py": {
+    "packaged_sha256": "26b548b660ca1320549eff68ed4c30a1ad38291515b63909cae1074c9dedbf68"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/full_cohort.py": {
+    "packaged_sha256": "55e60afc1bb32c4df39ccb9901cb8cdc9467f6a1c9f9efccfcad595305e90f42"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/full_workers.py": {
+    "packaged_sha256": "167161cbe285ef767fd743bf91a531bfb1dc133689232af4704f4c340eecfa6c"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/g_common.py": {
+    "packaged_sha256": "b570f27a54b29d2fd1988373ad58011eb497eacf5a332f2fe19ca9690e2e5463"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/gpu_admission.py": {
+    "packaged_sha256": "7c129c92aae3d92f922c59e4be920c7c85ebfef64dada121e4665fb86443e9bf"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/gpu_shared.py": {
+    "packaged_sha256": "8e8ff9ac1b7ac04165a0dcbda90701c9b4903cc0ded1154976aa94cd31f229b1"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/gpu_supervisor.py": {
+    "packaged_sha256": "9c353f2a2ccb822752a8a708bf33e1597c3325db3e4712ed653a7baecac861a1"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/model_gemma4_12b.py": {
+    "packaged_sha256": "62dea1d0b7af0b7d219c9a4115e17fbb9ded15d82921c1b882860c695b0593f8"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/model_stage.py": {
+    "packaged_sha256": "839921a7c7a3b4853226dbafd55a58be6569eefd8ec7f6a2ba0a6b24bbfbd6e0"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/native_rules.py": {
+    "packaged_sha256": "80ec63b0f7ea3c062ea5129aeec6376196edddd124bf0acfa439dbae950f9e9b"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/onevision_protocol.py": {
+    "packaged_sha256": "90069bf3c5a6d5c7968ceb5d31139321651c101ef3a51d288373079f6b32dbad"
+  },
+  "MIRAGE_exp/formal/mattr_gemma4_12b_gqa_pairs_neutral_20261206_mainline_20261204/rank4.py": {
+    "packaged_sha256": "e08730be87bb7abcdfad2879e3364b9e907e1db7c04b8718756fe55463d22366"
+  },
+  "MIRAGE_exp/formal/mattr_gqa_neutral_mainline_20261204/acl_residual_probe.py": {
+    "packaged_sha256": "b10942a0fa33f6f47919fecc9be992e9a7d35d8f32ca7aa0fc1c909241b239a9"
+  },
+  "MIRAGE_exp/formal/mattr_gqa_neutral_mainline_20261204/expanded_sham_data.py": {
+    "packaged_sha256": "451b3250c877260d25f93afee263923869b9408353e1497eaf57fab254a14db1"
+  },
+  "MIRAGE_exp/formal/mattr_gqa_neutral_mainline_20261204/expanded_sham_stage.py": {
+    "packaged_sha256": "f6a29f37ec82b8bcf36658af5e53529bbf062ecdbd8ec5b6ecf247cc5fac2cd4"
+  },
+  "MIRAGE_exp/formal/mattr_gqa_neutral_mainline_20261204/full_cohort.py": {
+    "packaged_sha256": "55e60afc1bb32c4df39ccb9901cb8cdc9467f6a1c9f9efccfcad595305e90f42"
+  },
+  "MIRAGE_exp/formal/mattr_gqa_neutral_mainline_20261204/full_workers.py": {
+    "packaged_sha256": "167161cbe285ef767fd743bf91a531bfb1dc133689232af4704f4c340eecfa6c"
+  },
+  "MIRAGE_exp/formal/mattr_gqa_neutral_mainline_20261204/mixed_g.py": {
+    "packaged_sha256": "e2bb2f48502b20a1fb0c90f921db0f56b5c795e3b7e0a9b088fe2755623042fd"
+  },
+  "MIRAGE_exp/formal/mattr_gqa_neutral_mainline_20261204/rank4.py": {
+    "packaged_sha256": "e08730be87bb7abcdfad2879e3364b9e907e1db7c04b8718756fe55463d22366"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202/e_jobs.py": {
+    "packaged_sha256": "054596101d411fc5c40a6b7faff77a83fd7ac6e0055889fe5890d1e492735996"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202/e_mattr.py": {
+    "packaged_sha256": "6738050a9097dddfb5219c38c6c97618e6c02b650abf5a2158b59897cdac0b9f"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202/onevision_protocol.py": {
+    "packaged_sha256": "9d3831cc2c3863fb9ecccf67d1370c9a134fb8ceecf233d1e1cbacd908db9b8d"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/adapter.py": {
+    "packaged_sha256": "3122bfcfd7756dd2a21445ee8bf6514ecc923bc14f3daa2b36219c76b1e43a9f"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_controls.py": {
+    "packaged_sha256": "1b9b132f80ccc7bf769e4e35113c8ff1d02e2ea6b7e64825976d8e033d207d08"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_jobs.py": {
+    "packaged_sha256": "ff62c8b942ab12be33fa77eda4dffcbe4f5923912af85626887e5e6624456a93"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_jobs_impl.py": {
+    "packaged_sha256": "c96bfe40d4b8e973320c9ac47fd944bbf10407ccc08564fddbf7704c33853bbd"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_mattr.py": {
+    "packaged_sha256": "9d518162d520439295913a0ab9020991d31d8a756344194a5676c7234dc1cff1"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_pipeline.py": {
+    "packaged_sha256": "fe93d782f36e389eeb5ae4ca0bc10d2581b035a9530cd0a4191c923113ea039b"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_pipeline_impl.py": {
+    "packaged_sha256": "6b93f0568986b1d6be3261f041706007b936e0f6343e5c97e1dc45066a508d03"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_score.py": {
+    "packaged_sha256": "cc942f514e89b9dae0005dcbd08fd4a4e9351339c6a84e0a398458b2cac9b6c6"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/e_train.py": {
+    "packaged_sha256": "ca1a495022a89d1902df222542d650f5db1d08679d03f5d8f0a5b12682a6c77f"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/full_cohort.py": {
+    "packaged_sha256": "55e60afc1bb32c4df39ccb9901cb8cdc9467f6a1c9f9efccfcad595305e90f42"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/full_workers.py": {
+    "packaged_sha256": "167161cbe285ef767fd743bf91a531bfb1dc133689232af4704f4c340eecfa6c"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/g_common.py": {
+    "packaged_sha256": "7dda04930970c045b42b75bc292ea04676c128167c9a7e34b72548513d3acf76"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/gpu_admission.py": {
+    "packaged_sha256": "7c129c92aae3d92f922c59e4be920c7c85ebfef64dada121e4665fb86443e9bf"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/gpu_shared.py": {
+    "packaged_sha256": "8e8ff9ac1b7ac04165a0dcbda90701c9b4903cc0ded1154976aa94cd31f229b1"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/gpu_supervisor.py": {
+    "packaged_sha256": "9c353f2a2ccb822752a8a708bf33e1597c3325db3e4712ed653a7baecac861a1"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/model_qwen35_9b.py": {
+    "packaged_sha256": "0acc948fa8d412853cc12b9eb2bc751aebd122e2ac5eabed21b90b44e66cc842"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/model_stage.py": {
+    "packaged_sha256": "839921a7c7a3b4853226dbafd55a58be6569eefd8ec7f6a2ba0a6b24bbfbd6e0"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/native_rules.py": {
+    "packaged_sha256": "941d2e69fae5f7977e986fa63abc2d0e8a193708606749a8a8bcd1140fe4c907"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/onevision_protocol.py": {
+    "packaged_sha256": "14e57fecfd15a3253a758c985a0542d9ff6699d72068bcb6d29d2d4860230b35"
+  },
+  "MIRAGE_exp/formal/mattr_qwen35_9b_gqa_pairs_neutral_20261202_mainline_20261204/rank4.py": {
+    "packaged_sha256": "e08730be87bb7abcdfad2879e3364b9e907e1db7c04b8718756fe55463d22366"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_20261125/acl_todo/review_e2e3.py": {
+    "packaged_sha256": "ba9b91337937f767bd36a65c5c4bdf0b5353194c9b62b706c49f068be971a567"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_20261125/m_short_format_full10000/review_short_m.py": {
+    "packaged_sha256": "8d52778187e327b77293582460824c158e2b1e68bf623a0e41914992efff5dc5"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201/e_jobs.py": {
+    "packaged_sha256": "813a79cc4225c0b1ff9479dc1c052bfc5ef751549a9ad5a50d8d0d6d6633d1f2"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201/e_mattr.py": {
+    "packaged_sha256": "b7d21508e0fb59946e96810c1b65228db5aa2859eefb5afa71bf404ff012e556"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201/onevision_protocol.py": {
+    "packaged_sha256": "81e0ec8e1efed4db7b967136bc618cadc5bb3b51c8d23ebc9fcecea3f0326439"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/adapter.py": {
+    "packaged_sha256": "e8a96265f04db71fdc6aa7cfaa6f427938c394cfbc34598e6161c113979ac137"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_controls.py": {
+    "packaged_sha256": "284b3768f231de4940fcd783a8835f30343485e4bf4f090aaabad5779bd5c415"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_jobs.py": {
+    "packaged_sha256": "8cc1967025ed4c71afbb39b214638aed13e3d9090ce3970194653c34cea23406"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_jobs_impl.py": {
+    "packaged_sha256": "428dffcc1efae55532c735a47ed5153c453018c52c7a1f619c2f7d9595cff59a"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_mattr.py": {
+    "packaged_sha256": "7574bcc330e5de80d81f5e9e18f15375eaf330479f1f6d268e1673d0e262ac1a"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_pipeline.py": {
+    "packaged_sha256": "fe93d782f36e389eeb5ae4ca0bc10d2581b035a9530cd0a4191c923113ea039b"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_pipeline_impl.py": {
+    "packaged_sha256": "c7465d49de8c049d032dc317fbd6a274d82629ddf935998a1abb085375c7aa9f"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_score.py": {
+    "packaged_sha256": "cc942f514e89b9dae0005dcbd08fd4a4e9351339c6a84e0a398458b2cac9b6c6"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/e_train.py": {
+    "packaged_sha256": "26b548b660ca1320549eff68ed4c30a1ad38291515b63909cae1074c9dedbf68"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/full_cohort.py": {
+    "packaged_sha256": "55e60afc1bb32c4df39ccb9901cb8cdc9467f6a1c9f9efccfcad595305e90f42"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/full_workers.py": {
+    "packaged_sha256": "167161cbe285ef767fd743bf91a531bfb1dc133689232af4704f4c340eecfa6c"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/g_common.py": {
+    "packaged_sha256": "b570f27a54b29d2fd1988373ad58011eb497eacf5a332f2fe19ca9690e2e5463"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/gpu_admission.py": {
+    "packaged_sha256": "7c129c92aae3d92f922c59e4be920c7c85ebfef64dada121e4665fb86443e9bf"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/gpu_shared.py": {
+    "packaged_sha256": "8e8ff9ac1b7ac04165a0dcbda90701c9b4903cc0ded1154976aa94cd31f229b1"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/gpu_supervisor.py": {
+    "packaged_sha256": "9c353f2a2ccb822752a8a708bf33e1597c3325db3e4712ed653a7baecac861a1"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/model_qwen3vl_8b.py": {
+    "packaged_sha256": "2ce103b16507216ac057a9decf7fcf0252d08d8cbdd4d531692b4593a82c11ed"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/model_stage.py": {
+    "packaged_sha256": "839921a7c7a3b4853226dbafd55a58be6569eefd8ec7f6a2ba0a6b24bbfbd6e0"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/native_rules.py": {
+    "packaged_sha256": "6aa0f1ccf6d38135985c1d2fdd17f5ed6cf7fdd226999f2a5a5355a7571019fd"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/onevision_protocol.py": {
+    "packaged_sha256": "1dc4462d40c96aaf34879ef8445dc5432f3d4de1e723a9dffad633ca98fb12fd"
+  },
+  "MIRAGE_exp/formal/mattr_qwen3vl_gqa_pairs_neutral_20261201_mainline_20261204/rank4.py": {
+    "packaged_sha256": "e08730be87bb7abcdfad2879e3364b9e907e1db7c04b8718756fe55463d22366"
+  },
+  "MIRAGE_exp/formal/mirage_circuits_v22_20261116/src/discovery/mattr/__init__.py": {
+    "packaged_sha256": "f0a557471e3c9f1e16ec90bbea24317c67bcf78c9ba2edb3b5d652130a89b454"
+  },
+  "MIRAGE_exp/formal/mirage_circuits_v22_20261116/src/discovery/mattr/sigmoid_topk.py": {
+    "packaged_sha256": "4d6c98ed26f1bf2a6ffd8c31ae59efb670c207f80e52b0655e540a370f12f976"
+  },
+  "MIRAGE_exp/formal/mirage_circuits_v22_20261116/src/discovery/training/common.py": {
+    "packaged_sha256": "a250bd5111535390f5bb04894cb158adaabefb221168e662df80b09e1547030d"
+  },
+  "MIRAGE_exp/formal/mirage_circuits_v22_20261116/src/discovery/training/train.py": {
+    "packaged_sha256": "6f1afaa405aec63c36552aa3ae79962bad31098b31978baed0b2214006bb7a89"
+  },
+  "MIRAGE_exp/formal/mirage_mechanism_acl_20261127/evidence/design.py": {
+    "packaged_sha256": "e730f2cdc5eb1630c109cc8b7f2f9708dea28d5d9011915c443e7cd42489545a"
+  },
+  "MIRAGE_exp/formal/mirage_mechanism_acl_20261127/evidence/judge.py": {
+    "packaged_sha256": "3d77221405577b42fb94a57d1cb34e9337cf2c6c15eb30832c8f97d39d3b34f9"
+  },
+  "MIRAGE_exp/formal/qwen3vl_dochallu_damaged_20261124/judge_entry.py": {
+    "packaged_sha256": "24f410f4e858c739dc39c71308876c616a84d15303356e5ea91636398bfba464"
+  },
+  "experiments/MIRAGE_consistency_20261231/conditional.py": {
+    "packaged_sha256": "a4df5fa9ac931211f0c28fb21cfdb27eb9452bf4e68b4ce56c7e927e29da3944"
+  },
+  "experiments/MIRAGE_consistency_20261231/data.py": {
+    "packaged_sha256": "8d20507a5d8e4643a773751bcb98e15b9ed395b436699d4f0c45e45d6cb81d7f"
+  },
+  "experiments/MIRAGE_consistency_20261231/frozen.py": {
+    "packaged_sha256": "42cfd92b030caa68238022c8991f773d3df956a8775a9936157413c7d61c0794"
+  },
+  "experiments/MIRAGE_consistency_20261231/judge.py": {
+    "packaged_sha256": "7a0d58e5ec76ed7c0ff7077a9d99e4b2f6a91f20472414b7d67e87fad2d0a18f"
+  },
+  "experiments/MIRAGE_consistency_20261231/matched.py": {
+    "packaged_sha256": "8eac0e4c6a9c2fe9b0c300a8c9eb2b95e9fd87f67a5ef6e3316940b3e9b2f539"
+  },
+  "experiments/MIRAGE_consistency_20261231/paired.py": {
+    "packaged_sha256": "1368e36681f0311428f75624bfa48663b0407c8ad2308b7f0ba431fd63a13565"
+  },
+  "experiments/MIRAGE_consistency_20261231/paired_summary.py": {
+    "packaged_sha256": "94bca9d07f1cefbbaf9a2a32b5543e68d566be6815a6369749dc2514326d3e58"
+  },
+  "experiments/MIRAGE_consistency_20261231/panel.py": {
+    "packaged_sha256": "81b99f428bd94e6fa6faafb34c6ad861df4c4bdb401282d1cb992c5abde3fdf0"
+  },
+  "experiments/MIRAGE_consistency_20261231/paths.py": {
+    "packaged_sha256": "473b4e5e8a8bbac98b8803a03e586a50b072cfe6d8dcecee7cef90104382a194"
+  },
+  "experiments/MIRAGE_consistency_20261231/scene.py": {
+    "packaged_sha256": "90865357c48e0f97bdf26106baa767a943d5745c74a9b7271c4b59e9a299da74"
+  },
+  "experiments/MIRAGE_consistency_20261231/scene_panel.py": {
+    "packaged_sha256": "d2758c294fc31335e450994b714f2146af785c606c5fdea2b80ae5072a9eec7a"
+  },
+  "experiments/MIRAGE_consistency_20261231/score_panel.py": {
+    "packaged_sha256": "78c0d604c862c2f23b429cb135474afe2ec7537c0384792e5da5f450e075a703"
+  },
+  "experiments/MIRAGE_consistency_20261231/scripts/torchcast_capped.py": {
+    "packaged_sha256": "c0b6a0f075a7bf651de66d0927b22ade21cf0579d5e1b8256be6787d62905302"
+  },
+  "experiments/MIRAGE_consistency_20261231/sham.py": {
+    "packaged_sha256": "133cbe6e29f9c1f6b421311fd5cdbedaa883309208cb5883de566370c24c6641"
+  },
+  "experiments/MIRAGE_latex_backfill/replay_appendix.py": {
+    "packaged_sha256": "f09690e9bba7d7093c788dca010981626210d3fe6c81ae8b44e7397092208fa4"
+  },
+  "experiments/MIRAGE_latex_black_rescue/rescue.py": {
+    "packaged_sha256": "7027683747a62cd22a35b168c644b7d45aee666d691028f61317a107c1d0fd07"
+  },
+  "experiments/MIRAGE_latex_black_rescue/wave1_runtime.py": {
+    "packaged_sha256": "3ff7a3d380e790fcc31be6093a5626794844f0bb1666d96285014cde58465fd9"
+  },
+  "experiments/MIRAGE_latex_ci_paths/replay_random_intervals.py": {
+    "packaged_sha256": "882749448526ad15cfab09d3cb1a7070bd379983e5fb28c94e000a3e587618dd"
+  },
+  "experiments/MIRAGE_latex_full8000/capture.py": {
+    "packaged_sha256": "5e8a2f57b680f66991ee4f117c060726505344faf71f985635a3a392f2064a14"
+  },
+  "experiments/MIRAGE_latex_full8000/fit.py": {
+    "packaged_sha256": "e40741ffafd6dc7cb538086f8f1eb34d05fb0e269d9a4d86d8e54fd5a53bbb73"
+  },
+  "experiments/MIRAGE_latex_full8000/swaps.py": {
+    "packaged_sha256": "ed7b876b5620f58cd897d6f2e20813f0e0d91ce6d5614dc4ae808c26edee9a22"
+  },
+  "experiments/MIRAGE_latex_full8000/verify.py": {
+    "packaged_sha256": "57d12b89a32ffc988ae52d3be0117e19d652de9d9508c77854f060cd00783eed"
+  },
+  "experiments/MIRAGE_latex_natprompt_z/capture.py": {
+    "packaged_sha256": "3ba78248d7d10c4c68f1af53929e7a9156771f61f9c8c5bac735ec128dcff661"
+  },
+  "experiments/MIRAGE_latex_natprompt_z/exact_schedule.py": {
+    "packaged_sha256": "c87020f27e04715dea8c3720e053e2c88884699c172b021bca9a23e480958414"
+  },
+  "experiments/MIRAGE_latex_natprompt_z/reconcile_gemma.py": {
+    "packaged_sha256": "a3ea3ee974cc73f9f5f7ef3513b9379dab8f14fc4504bf95442b8a9b8e53668c"
+  },
+  "experiments/MIRAGE_latex_natprompt_z/replay_e7_gemma.py": {
+    "packaged_sha256": "b50df130e215ef1b8758be56685d076bdd10334d1aadb925fb53b628560c9ecf"
+  },
+  "experiments/MIRAGE_latex_r2_full2000/replay.py": {
+    "packaged_sha256": "f23a82e876aa3bc6f6385adc15374c8d03ad456c052ee5a82b3ed7d705e068a6"
+  },
+  "experiments/MIRAGE_latex_swaps_2000/swaps.py": {
+    "packaged_sha256": "a9d2c3897494390ae8ef7fd7ffd44d17babca48f267f50902b0da01d0b554f93"
+  },
+  "experiments/MIRAGE_latex_swaps_2000/wave1_runtime.py": {
+    "packaged_sha256": "b526fae737b8b42baa7ba40b10044a17b9caef3018a1bc72f2a092d1dc1d4cb0"
+  },
+  "experiments/MIRAGE_latex_table10/replay.py": {
+    "packaged_sha256": "75fc9fc301c0434fb0afffc3910c1504c6dc8380e06b32ed99e3f56a3201f67c"
+  },
+  "experiments/MIRAGE_latex_vizwiz_refit/refit.py": {
+    "packaged_sha256": "2af99ec0baab293457bc72b98f1ab485fb08bf530e100916bc302e81d3ee34ce"
+  },
+  "experiments/MIRAGE_v13_blackbox_replacement_mediation/mediation.py": {
+    "packaged_sha256": "20a3e2eff49c9b7ecc2358c6287862584b3fe8a3869ecd4857e495f5b5d5ed03"
+  },
+  "experiments/MIRAGE_v13_blackbox_replacement_mediation/wave1_runtime.py": {
+    "packaged_sha256": "3ff7a3d380e790fcc31be6093a5626794844f0bb1666d96285014cde58465fd9"
+  },
+  "experiments/MIRAGE_v13_blackbox_scene/blackbox_scene.py": {
+    "packaged_sha256": "9c1dc5c05caf5a388110ad3f799fe83b53b4c54ee37c0f01ea2a6617be322bbe"
+  },
+  "experiments/MIRAGE_v13_blackbox_scene/migrate_layout.py": {
+    "packaged_sha256": "a463c1990fd0b1d9cb6ed86494e6a508c31e4aba781b5c794eb05386ac5548ea"
+  },
+  "experiments/MIRAGE_v13_blackbox_scene/wave1_runtime.py": {
+    "packaged_sha256": "3ff7a3d380e790fcc31be6093a5626794844f0bb1666d96285014cde58465fd9"
+  },
+  "experiments/MIRAGE_v13_table2a_unified/table2a.py": {
+    "packaged_sha256": "b7125c4f34198de8818376da2340c04d731ce919ddc8a1acc874b222d21c8398"
+  },
+  "experiments/intersection_circuit_validation/scripts/core_judge.py": {
+    "packaged_sha256": "8b7da660286cf9592a36101256de60f46df5a7b8c4f09383b5d001f482fc207b"
+  },
+  "experiments/intersection_circuit_validation/scripts/core_runner.py": {
+    "packaged_sha256": "f081808dee0de5bb0db3cd2ade14cda969f2ca61b32cde3257571e09a1ab1e03"
+  },
+  "experiments/intersection_circuit_validation/scripts/core_stats.py": {
+    "packaged_sha256": "ea94a5779caf124657370aa0077b8e61938ca956bc3d67abf115f6c8271eef6b"
+  },
+  "experiments/intersection_circuit_validation/scripts/paths/analyze.py": {
+    "packaged_sha256": "785a2eb194551caf32cabde585572b8449a859a73eb6c49d8ba300f8ec6ecfed"
+  },
+  "experiments/intersection_circuit_validation/scripts/paths/audit_inputs.py": {
+    "packaged_sha256": "5f3d5844cc53ce19fb8a4536a7e808c838482412d373cc48ac4f1f608ebda2e9"
+  },
+  "experiments/intersection_circuit_validation/scripts/paths/publish.py": {
+    "packaged_sha256": "ef2952da0d5e832782e5a23c623e24878c072ab2cf46dbbe322e436412fe013e"
+  },
+  "experiments/intersection_circuit_validation/scripts/paths/runner.py": {
+    "packaged_sha256": "3e4abd32f5f795d8fb6d7966778f875f3b7e88d0dc01cd79611e105fd9e8d7ff"
+  },
+  "experiments/intersection_circuit_validation/scripts/torchcast_capped.py": {
+    "packaged_sha256": "c0b6a0f075a7bf651de66d0927b22ade21cf0579d5e1b8256be6787d62905302"
+  },
+  "experiments/intersection_circuit_validation/scripts/verified_checkpoint.py": {
+    "packaged_sha256": "5df7b728272b534be1d236edfac85ef4036931f777debf9768d2041862f72202"
+  },
+  "experiments/p0_asserted_circuit_response/paired_stats.py": {
+    "packaged_sha256": "f1f214495af11d2e2493f332ab71fc54fe3768914fe76f247c135f8277ffbb74"
+  },
+  "experiments/p0_background_replacement_mediation/worker.py": {
+    "packaged_sha256": "81882764c0b793e095bb20252a20ec4c3a0c649c11a6f001f90cc913f65f8359"
+  },
+  "torchcast_decision_deploy/decide.py": {
+    "packaged_sha256": "fc786fdf96d1cac33681d6ac8f171f9b0ea3ab147f3006e43a789db41fc96231"
+  },
+  "torchcast_decision_deploy/requirements-runtime.txt": {
+    "packaged_sha256": "5ed09b2e8d4cb6b4610f6a324049bbad54baeba69871a2994e7356259986ced0"
+  },
+  "torchcast_decision_deploy/runtime.py": {
+    "packaged_sha256": "1ffbe25a0bb16f6bb11c4072a5960454d312dc688c1452e197584c6e74ffe573"
+  }
+}

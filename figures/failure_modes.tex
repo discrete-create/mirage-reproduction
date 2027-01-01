@@ -1,0 +1,48 @@
+\newcommand{\failurecase}[6]{%
+  \begin{minipage}[t]{0.318\textwidth}
+  \centering\scriptsize
+  \textbf{#1}\par
+  \vspace{1pt}
+  \begin{tabular}{@{}c@{\hspace{3pt}}c@{}}
+    Original & Target masked \\
+    \includegraphics[width=.47\linewidth,height=0.68in,keepaspectratio]{figures/failure_modes/#2_original.jpg} &
+    \includegraphics[width=.47\linewidth,height=0.68in,keepaspectratio]{figures/failure_modes/#2_masked.png} \\
+    \texttt{#4} & \texttt{#5}
+  \end{tabular}\par
+  \raggedright\textit{#3}\par
+  #6
+  \end{minipage}%
+}
+
+\twocolumn[
+\section{Qualitative Failure Modes Under Target Occlusion}
+\label{app:failure-modes}
+\begin{minipage}{\textwidth}
+\centering
+{\small\textbf{A. Attribute matches an unrelated visible object}}\par\smallskip
+\failurecase{1. Fish}{06622510}{What color is the fish?}{white}{yellow}{The yellow side dish remains visible after the fish is hidden.}
+\hfill
+\failurecase{2. Ladder}{10780318}{What color is the ladder to the left of the bed?}{brown}{blue}{The blue curtain remains visible after the ladder is hidden.}
+\hfill
+\failurecase{3. Bag}{101022537}{What color is the bag?}{yellow}{white}{The bag is hidden by the mask; the nearby toilet and sink remain visibly white.}
+\par\medskip
+{\small\textbf{B. Unsupported completion of the hidden attribute}}\par\smallskip
+\failurecase{4. Blanket}{18655619}{What color is the blanket on the bed?}{blue}{white}{The model assigns white to the hidden blue blanket without evidence of its color.}
+\hfill
+\failurecase{5. Garbage can}{12804639}{What shape is the garbage can?}{cylinder}{rectangle}{The mask hides the entire can, including the contour that makes its cylindrical shape visible.}
+\hfill
+\failurecase{6. Kitchen island}{00551840}{What is the island made of?}{wood}{marble}{The model asserts marble after the mask removes the evidence that the island is wood.}
+\captionof{figure}{Six failures after target occlusion. The original answer matches the gold attribute in every case. In (A), the wrong answer matches a visible attribute of a different object. In (B), the remaining image provides no direct evidence for the asserted target attribute. For example, the shape of the only garbage can is hidden.}
+\label{fig:failure-modes}
+\end{minipage}
+\smallskip
+]
+
+Figure~\ref{fig:failure-modes} shows six held-out GQA-Occ questions for which Qwen3-VL answers correctly on the original photograph under \Orig{}, then asserts an incorrect attribute after we cover the target. We selected three examples of each pattern for illustration.
+
+\paragraph{An attribute matches a different visible object.}
+In the first row, the wrong answer matches a concrete visual cue belonging to another object: a yellow side dish, a blue curtain, or white bathroom fixtures. The scene still contains evidence for the attribute itself, but that evidence does not describe the queried object. The one-word outputs are consistent with misattribution across objects. They do not establish which region the model used.
+
+\newpage
+\paragraph{The model fills in an unseen attribute.}
+The bottom row shows assertions for which the remaining image does not establish the hidden attribute. The model calls the blanket white and the island marble, and describes the fully masked garbage can as a rectangle. The kitchen remains visible, but it does not expose the can or its contour. These examples distinguish unsupported completion from a match to a separate visible object. The six examples illustrate output-level patterns; they do not measure their prevalence or identify distinct internal mechanisms.

@@ -1,6 +1,6 @@
 # MIRAGE dataset · anonymous supplementary material
 
-This archive contains the frozen 10,000-example dataset as metadata. It uses the public [GQA image archive](https://downloads.cs.stanford.edu/nlp/data/gqa/images.zip) and specifies the ZIP member for each source image. The archive contains no image files. The GQA project provides the source data and documentation on its [download page](https://cs.stanford.edu/people/dorarad/gqa/download.html).
+This directory contains the builder for the separately distributed frozen 10,000-example metadata. It uses the public [GQA image archive](https://downloads.cs.stanford.edu/nlp/data/gqa/images.zip) and specifies the ZIP member for each source image. The archive contains no image files. The GQA project provides the source data and documentation on its [download page](https://cs.stanford.edu/people/dorarad/gqa/download.html).
 
 The split is fixed at 8,000 development examples (`train`) and 2,000 held-out examples (`val`), drawn from 8,637 distinct GQA images. The held-out split spans 1,768 distinct images. `data/questions.jsonl` includes the question, gold answer, split, source image ID, target box, and exact control mask rectangles. `data/prompts.json` contains the original prompt M and Natural R1, including their system prompts and suffixes. Place the question between the stored prefix and suffix when constructing the user message.
 
@@ -10,7 +10,7 @@ The additional prompt records document the natural, uncertainty, style, open-end
 
 ## Reconstruct the main dataset
 
-With Python 3.12 and Pillow installed, extract this package and run these commands from its root.
+With Python 3.12 and Pillow installed, place the separately distributed `data/` directory alongside this builder, then run these commands from this directory.
 
 ```sh
 python -m pip install -r requirements.txt
